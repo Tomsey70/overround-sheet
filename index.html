@@ -28,10 +28,8 @@ h2{font-size:20px;margin:34px 0 8px}
 <span class=pill>Free daily email · UK &amp; Ireland</span>
 <h1>Two thirds of the price you pay at the book is margin, not opinion.</h1>
 <p class=lede>Every UK and Irish race, ranked by overround — the cut the bookmaker builds into the prices. One email, every morning, before the first race. Know which races are worth your money before you place it.</p>
-<form action="https://formsubmit.co/tomsey70@gmail.com" method="POST">
+<form onsubmit="location.href='mailto:tomsey70@gmail.com?subject=Overround%20Sheet%20signup&body='+encodeURIComponent('Please add me to the daily Overround Sheet email: '+this.email.value);return false">
   <input type=email name=email placeholder="you@example.com" required>
-  <input type=hidden name=_subject value="Overround Sheet signup">
-  <input type=hidden name=_next value="https://overround-sheet.surge.sh/thanks.html">
   <button type=submit>Send me the sheet</button>
 </form>
 <small>No card. Unsubscribe any time.</small>

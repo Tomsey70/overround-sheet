@@ -1,0 +1,44 @@
+name: overround-daily
+
+# Rebuilds the Overround Sheet from Sporting Life racecards and publishes it on GitHub Pages.
+# Runs entirely in the cloud — no PC, no browser, no Hermes, no secrets.
+
+on:
+  schedule:
+    - cron: "0 8 * * *"   # 08:00 UTC, ~5h before the first race
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overround
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: build sheet
+        run: python3 _src/build.py .
+
+      - name: commit
+        run: |
+          git config user.name "overround-bot"
+          git config user.email "overround-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "sheet $(date -u +%F)"
+          git push
+
+      - name: tell search engines (IndexNow)
+        run: |
+          curl -sS -o /dev/null -w "indexnow %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{"host":"tomsey70.github.io","key":"d2785359fc932386e6210687542ab5fd","keyLocation":"https://tomsey70.github.io/overround-sheet/d2785359fc932386e6210687542ab5fd.txt","urlList":["https://tomsey70.github.io/overround-sheet/","https://tomsey70.github.io/overround-sheet/calculator.html"]}'

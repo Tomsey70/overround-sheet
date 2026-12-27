@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tomsey70.github.io/overround-sheet/sitemap.xml

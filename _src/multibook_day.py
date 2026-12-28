@@ -28,6 +28,16 @@ RACE_JS = r"""() => {
 }"""
 
 
+BRANDS_JS = r"""() => {
+  const o = {};
+  document.querySelectorAll('[data-bk] img[alt]').forEach(i => {
+    const k = i.closest('[data-bk]').getAttribute('data-bk');
+    if (k && !o[k]) o[k] = i.getAttribute('alt');
+  });
+  return o;
+}"""
+
+
 def dec(o):
     o = o.strip().upper()
     if o == "EVS":
@@ -53,6 +63,7 @@ def score(rows):
     margins = sorted((sum(1.0 / x for x in v.values()), k) for k, v in per_book.items())
     mid = margins[len(margins) // 2]
     return {
+        "per_book_pct": {k: round(m * 100, 1) for m, k in margins},
         "runners": len(rows),
         "books": len(per_book),
         "best_overround_pct": round(best * 100, 1),
@@ -77,7 +88,8 @@ def main(limit=0):
     if limit:
         races = races[:limit]
     out_path = f"multibook-{day}.json"
-    out = {"date": day, "source": src, "races": []}
+    out = {"date": day, "source": src, "races": [], "brands": {}}
+    brands = out["brands"]
     plat = "windows" if sys.platform.startswith("win") else "linux"
     with Camoufox(headless=True, humanize=True, os=plat, i_know_what_im_doing=True) as b:
         page = b.new_page()
@@ -96,6 +108,8 @@ def main(limit=0):
                         if page.evaluate("document.querySelectorAll('tr.diff-row').length") > 0:
                             break
                 rows = page.evaluate(RACE_JS)
+                for k, v in page.evaluate(BRANDS_JS).items():
+                    brands.setdefault(k, v)
                 if not rows:  # Cloudflare interstitial won the race -> one reload
                     page.reload(wait_until="domcontentloaded", timeout=60000)
                     page.wait_for_timeout(12000)
@@ -144,7 +158,7 @@ overround: 100% is a fair book, 120% means the book keeps about 17% of everythin
 <table><thead><tr><th>Time</th><th>Meeting</th><th class="num">Runners</th><th class="num">Books</th>
 <th class="num">Best (all)</th><th class="num">Best fixed</th><th class="num">Median book</th><th class="num">SL</th></tr></thead>
 <tbody>{body}</tbody></table>
-<p><a href="./">Full sheet</a> &middot; <a href="calculator.html">Overround calculator</a></p>
+<p><a href="./">Full sheet</a> &middot; <a href="bookmakers.html">Bookmaker ranking</a> &middot; <a href="calculator.html">Overround calculator</a></p>
 <form method=get action="https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec" target=_blank>
   <input type=hidden name=a value=subscribe>
   <input type=email name=email placeholder="you@example.com" required>

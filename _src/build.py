@@ -55,7 +55,10 @@ def race_overround(rides):
     prices = [decimal((r.get("betting") or {}).get("current_odds")) for r in rides]
     if len(prices) < 3 or any(p is None for p in prices):
         return None, 0
-    return (sum(1 / p for p in prices) - 1) * 100, len(prices)
+    ov = (sum(1 / p for p in prices) - 1) * 100
+    if ov < 0:  # card priced under 100% = runners missing from SL's card, not a real edge
+        return None, 0
+    return ov, len(prices)
 
 
 def main():

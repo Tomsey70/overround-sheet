@@ -32,6 +32,8 @@ jobs:
           key: camoufox-158
 
       - name: install camoufox
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install --quiet camoufox[geoip]
           python -m camoufox fetch

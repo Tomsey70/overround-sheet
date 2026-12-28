@@ -18,10 +18,11 @@ def main():
     worst = max(rs, key=lambda r: r["median_book_overround_pct"]) if rs else None
     run_txt = ""
     if med and worst:
-        run_txt = (f"<p>Measured on {d['date']} over {len(rs)} races: the median bookmaker priced a race "
-                   f"at <b>{med:.1f}%</b> (that is a {med - 100:.1f}% margin), and the widest was "
-                   f"<b>{worst['meeting']} {worst['time']}</b> at <b>{worst['median_book_overround_pct']:.1f}%</b> "
-                   f"(a {worst['median_book_overround_pct'] - 100:.1f}% margin). "
+        run_txt = (f"<p>Measured on {d['date']} over {len(rs)} races, the median bookmaker's odds added up to "
+                   f"<b>{med:.1f}%</b> — {med - 100:.1f} points above a fair book, about {100 - 10000 / med:.0f}% of every pound staked. "
+                   f"The widest was <b>{worst['meeting']} {worst['time']}</b> at "
+                   f"<b>{worst['median_book_overround_pct']:.1f}%</b>, about "
+                   f"{100 - 10000 / worst['median_book_overround_pct']:.0f}% of every pound staked. "
                    f"<a href='bookmakers.html'>Every bookmaker's average</a> is on its own page.</p>")
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -35,8 +36,8 @@ th:first-child,td:first-child{{text-align:left}}small{{color:#555}}</style></hea
 <p><b>Overround is the percentage a bookmaker's odds add up to.</b> A fair book adds up to 100%.
 Anything above 100% is the bookmaker's margin: the slice they keep whatever happens in the race.</p>
 <p>Add the implied probabilities of every runner: 1 / decimal odds, times 100. If the six runners in a
-race price at 2.0, 4.0, 6.0, 8.0, 12.0 and 25.0, those add up to 113.7%. The overround is 113.7%,
-the margin is 13.7%.</p>
+race price at 2.0, 4.0, 6.0, 8.0, 12.0 and 25.0, those add up to 116.5%. The overround is 116.5%, and
+about 14.2% of every pound staked is the bookmaker's edge.</p>
 {run_txt}
 <h2>Why it matters more than the odds you look at</h2>
 <p>Two bookmakers can both look generous on the favourite and still be miles apart overall. One prices

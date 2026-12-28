@@ -95,6 +95,10 @@ def main(limit=0):
                         if page.evaluate("document.querySelectorAll('tr.diff-row').length") > 0:
                             break
                 rows = page.evaluate(RACE_JS)
+                if not rows:  # Cloudflare interstitial won the race -> one reload
+                    page.reload(wait_until="domcontentloaded", timeout=60000)
+                    page.wait_for_timeout(12000)
+                    rows = page.evaluate(RACE_JS)
                 if not rows:
                     rec["error"] = f"no rows ({title[:40]})"
                 else:

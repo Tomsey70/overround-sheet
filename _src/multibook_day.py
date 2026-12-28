@@ -84,7 +84,8 @@ def main(limit=0):
         for i, r in enumerate(races, 1):
             url = f"https://www.oddschecker.com/horse-racing/{slug(r['meeting'])}/{r['time']}/winner"
             rec = {"meeting": r["meeting"], "time": r["time"], "url": url,
-                   "sl_overround_pct": float(r["overround_pct"]) if r.get("overround_pct") else None}
+                   # build.py stores the margin (overround - 100), these columns are totals
+                   "sl_overround_pct": round(float(r["overround_pct"]) + 100, 1) if r.get("overround_pct") else None}
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 title = page.title()
@@ -135,10 +136,11 @@ table{{border-collapse:collapse;width:100%}}.num{{text-align:right}}
 th,td{{padding:.35rem .5rem;border-bottom:1px solid #ddd}}.num{{text-align:right}}
 .bad{{color:#b00}}.good{{color:#070}}</style></head><body>
 <h1>Best-price overround &mdash; {day}</h1>
-<p>Best odds available on each runner across every bookmaker Oddschecker lists. A book with a
-100% overround takes nothing; 120% takes a fifth of every stake. <b>Best (all books)</b> includes
-Betfair/Matchbook exchange prices; <b>best fixed-odds</b> excludes them; <b>median book</b> is the
-typical single bookmaker. <b>SL</b> is the Sporting Life card's own overround.</p>
+<p>Best odds available on each runner across every bookmaker Oddschecker lists. Every column is total
+overround: 100% is a fair book, 120% means the book keeps about 17% of everything staked
+(100 - 10000/overround). <b>Best (all books)</b> includes Betfair/Matchbook exchange prices;
+<b>best fixed-odds</b> excludes them; <b>median book</b> is the typical single bookmaker;
+<b>SL</b> is the Sporting Life card's own overround.</p>
 <table><thead><tr><th>Time</th><th>Meeting</th><th class="num">Runners</th><th class="num">Books</th>
 <th class="num">Best (all)</th><th class="num">Best fixed</th><th class="num">Median book</th><th class="num">SL</th></tr></thead>
 <tbody>{body}</tbody></table>

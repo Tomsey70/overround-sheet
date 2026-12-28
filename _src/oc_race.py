@@ -36,8 +36,13 @@ def main(url):
     with Camoufox(headless=True, humanize=True, os=("windows" if sys.platform.startswith("win") else "linux"), i_know_what_im_doing=True) as b:
         p = b.new_page()
         p.goto(url, wait_until="domcontentloaded", timeout=60000)
-        p.wait_for_timeout(15000)
         title = p.title()
+        for _ in range(9):
+            p.wait_for_timeout(5000)
+            title = p.title()
+            if "Just a moment" not in title and "Attention Required" not in title:
+                if p.evaluate("document.querySelectorAll('tr.diff-row').length") > 0:
+                    break
         rows = p.evaluate(JS)
     if not rows:
         print(json.dumps({"title": title, "runners": 0, "error": "no priced rows"}))

@@ -130,6 +130,11 @@ def main(limit=0):
                 json.dump(out, open(out_path, "w", encoding="utf-8"), indent=1)
     json.dump(out, open(out_path, "w", encoding="utf-8"), indent=1)
     write_page(out, day)
+    slim = {"date": day, "races": [
+        {k: r[k] for k in ("meeting", "time", "runners", "books", "best_overround_pct",
+                           "median_book_overround_pct", "sl_overround_pct") if k in r}
+        for r in out["races"] if "best_overround_pct" in r]}
+    json.dump(slim, open("today.json", "w", encoding="utf-8"), indent=1)
     print("wrote", out_path, len(out["races"]), flush=True)
 
 

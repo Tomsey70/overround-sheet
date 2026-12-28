@@ -56,6 +56,9 @@ jobs:
       - name: bookmaker ranking page
         run: python3 _src/books_page.py
 
+      - name: explainer page
+        run: python3 _src/guide_page.py
+
       - name: commit
         run: |
           git config user.name "overround-bot"
@@ -78,4 +81,4 @@ jobs:
         run: |
           curl -sS -o /dev/null -w "indexnow %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
             -H "Content-Type: application/json; charset=utf-8" \
-            -d '{"host":"tomsey70.github.io","key":"d2785359fc932386e6210687542ab5fd","keyLocation":"https://tomsey70.github.io/overround-sheet/d2785359fc932386e6210687542ab5fd.txt","urlList":["https://tomsey70.github.io/overround-sheet/","https://tomsey70.github.io/overround-sheet/best-price.html","https://tomsey70.github.io/overround-sheet/bookmakers.html"]}'
+            -d '{"host":"tomsey70.github.io","key":"d2785359fc932386e6210687542ab5fd","keyLocation":"https://tomsey70.github.io/overround-sheet/d2785359fc932386e6210687542ab5fd.txt","urlList":["https://tomsey70.github.io/overround-sheet/","https://tomsey70.github.io/overround-sheet/best-price.html","https://tomsey70.github.io/overround-sheet/bookmakers.html","https://tomsey70.github.io/overround-sheet/embed.html","https://tomsey70.github.io/overround-sheet/what-is-overround.html"]}'

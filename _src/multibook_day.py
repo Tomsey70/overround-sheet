@@ -145,6 +145,11 @@ overround: 100% is a fair book, 120% means the book keeps about 17% of everythin
 <th class="num">Best (all)</th><th class="num">Best fixed</th><th class="num">Median book</th><th class="num">SL</th></tr></thead>
 <tbody>{body}</tbody></table>
 <p><a href="./">Full sheet</a> &middot; <a href="calculator.html">Overround calculator</a></p>
+<form method=get action="https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec" target=_blank>
+  <input type=hidden name=a value=subscribe>
+  <input type=email name=email placeholder="you@example.com" required>
+  <button type=submit>Send me this by email each morning</button>
+</form>
 </body></html>"""
     open("best-price.html", "w", encoding="utf-8").write(html)
 

@@ -61,6 +61,16 @@ jobs:
           git diff --cached --quiet || git commit -m "best-price $(date -u +%F)"
           git push
 
+      - name: publish today's card for the email list
+        env:
+          OVERROUND_KEY: ${{ secrets.OVERROUND_KEY }}
+          DAY: ${{ github.run_id }}
+        run: |
+          D=$(date -u +%F)
+          python3 -c "import json,os;day=os.environ['D'];print(json.dumps({'k':os.environ['OVERROUND_KEY'],'a':'overpublish','day':day,'csv':open('overround-'+day+'.csv').read()}))" > payload.json
+          curl -sS -m 60 -X POST "https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec" -H "Content-Type: application/json" --data-binary @payload.json -L
+          rm -f payload.json
+
       - name: tell search engines (IndexNow)
         run: |
           curl -sS -o /dev/null -w "indexnow %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \

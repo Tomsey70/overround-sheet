@@ -27,15 +27,16 @@ tr.bad td:nth-child(4){color:#b3261e}tr.good td:nth-child(4){color:var(--acc)}
 h2{font-size:20px;margin:34px 0 8px}
 </style></head><body><div class=wrap>
 <span class=pill>Free daily email · UK &amp; Ireland</span>
-<h1>The book keeps a sixth of every stake on the average race. Two fifths on the worst.</h1>
+<h1>The book keeps a sixth of every stake on the average race. More than a third on the worst.</h1>
 <p class=lede>Every UK and Irish race, ranked by overround — the cut the bookmaker builds into the prices. One email, every morning, before the first race. Know which races are worth your money before you place it.</p>
-<form onsubmit="location.href='mailto:tomsey70@gmail.com?subject=Overround%20Sheet%20signup&body='+encodeURIComponent('Please add me to the daily Overround Sheet email: '+this.email.value);return false">
+<form method=get action="https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec" target=_blank>
+  <input type=hidden name=a value=subscribe>
   <input type=email name=email placeholder="you@example.com" required>
   <button type=submit>Send me the sheet</button>
 </form>
 <small>No card. Unsubscribe any time.</small>
 <div class=card><b>Today's sheet — {{DATE_LONG}}, {{N}} races.</b><br>
-Racecards price the whole field so the book holds a profit whatever wins. That cut is the overround: at 40%+ you are playing a game with a one-fifth house edge; at 10% the field is priced tight. Below is today's card, sorted worst value first.
+Racecards price the whole field so the book holds a profit whatever wins. That cut is the overround: at 40%+ the book keeps nearly a third of everything staked; at 10% it keeps under a tenth. Below is today's card, sorted worst value first.
 <table><tr><th>Time</th><th>Meeting</th><th>Runners</th><th>Margin</th></tr>
 {{ROWS}}</table>
 <small>Computed from the day's racecard prices at Sporting Life, {{DATE_SHORT}}. Median across the card: {{MEDIAN}}. Margin = the book's prices add up to more than 100%; a fair book is 0%.</small></div>

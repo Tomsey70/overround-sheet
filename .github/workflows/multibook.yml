@@ -1,0 +1,51 @@
+name: multibook
+
+# Best-price overround across every bookmaker Oddschecker lists.
+# Stealth Firefox (Camoufox) rendered on the GitHub runner - no PC, no secrets.
+
+on:
+  workflow_dispatch:
+    inputs:
+      race_url:
+        description: "Oddschecker race page URL to test"
+        default: "https://www.oddschecker.com/horse-racing/catterick/12:10/winner"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: cache camoufox browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/camoufox
+          key: camoufox-158
+
+      - name: install camoufox
+        run: |
+          pip install --quiet camoufox[geoip]
+          python -m camoufox fetch
+
+      - name: interactive deps
+        run: python -m playwright install-deps firefox || sudo apt-get install -y libgtk-3-0 libdbus-glib-1-2 || true
+
+      - name: parse one race
+        run: |
+          python _src/oc_race.py "${{ github.event.inputs.race_url }}" | tee oc_one.json
+
+      - name: upload json
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oc-one
+          path: oc_one.json

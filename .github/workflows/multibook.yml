@@ -1,23 +1,29 @@
 name: multibook
 
 # Best-price overround across every bookmaker Oddschecker lists.
-# Stealth Firefox (Camoufox) rendered on the GitHub runner - no PC, no secrets.
+# Stealth Firefox (Camoufox) on the GitHub runner - no PC, no secrets, $0.
 
 on:
+  schedule:
+    - cron: "0 7 * * *"   # 07:00 UTC, a few hours before the first race
   workflow_dispatch:
     inputs:
-      race_url:
-        description: "Oddschecker race page URL to test"
-        default: "https://www.oddschecker.com/horse-racing/catterick/12:10/winner"
+      limit:
+        description: "Only the first N races (0 = all)"
+        default: "0"
         required: false
 
 permissions:
   contents: write
 
+concurrency:
+  group: overround
+  cancel-in-progress: false
+
 jobs:
-  smoke:
+  multibook:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -41,13 +47,22 @@ jobs:
       - name: interactive deps
         run: python -m playwright install-deps firefox || sudo apt-get install -y libgtk-3-0 libdbus-glib-1-2 || true
 
-      - name: parse one race
-        run: |
-          python _src/oc_race.py "${{ github.event.inputs.race_url }}" | tee oc_one.json
+      - name: build sheet
+        run: python3 _src/build.py .
 
-      - name: upload json
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: oc-one
-          path: oc_one.json
+      - name: best-price overround
+        run: python3 _src/multibook_day.py "${{ github.event.inputs.limit || '0' }}"
+
+      - name: commit
+        run: |
+          git config user.name "overround-bot"
+          git config user.email "overround-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "best-price $(date -u +%F)"
+          git push
+
+      - name: tell search engines (IndexNow)
+        run: |
+          curl -sS -o /dev/null -w "indexnow %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{"host":"tomsey70.github.io","key":"d2785359fc932386e6210687542ab5fd","keyLocation":"https://tomsey70.github.io/overround-sheet/d2785359fc932386e6210687542ab5fd.txt","urlList":["https://tomsey70.github.io/overround-sheet/","https://tomsey70.github.io/overround-sheet/best-price.html"]}'

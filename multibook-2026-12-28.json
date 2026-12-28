@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-28",
+ "source": "overround-2026-12-28.csv",
+ "races": [
+  {
+   "meeting": "Limerick",
+   "time": "13:40",
+   "url": "https://www.oddschecker.com/horse-racing/limerick/13:40/winner",
+   "sl_overround_pct": 65.2,
+   "runners": 19,
+   "books": 25,
+   "best_overround_pct": 112.5,
+   "best_fixed_overround_pct": 149.3,
+   "median_book_overround_pct": 161.4,
+   "median_book": "B3",
+   "title": "Limerick 13:40 Betting Odds- Winner | Horse Racing | Oddschecker"
+  },
+  {
+   "meeting": "Limerick",
+   "time": "15:20",
+   "url": "https://www.oddschecker.com/horse-racing/limerick/15:20/winner",
+   "sl_overround_pct": 54.5,
+   "runners": 21,
+   "books": 25,
+   "best_overround_pct": 111.7,
+   "best_fixed_overround_pct": 141.7,
+   "median_book_overround_pct": 166.2,
+   "median_book": "FB",
+   "title": "Limerick 15:20 Betting Odds- Winner | Horse Racing | Oddschecker"
+  },
+  {
+   "meeting": "Leopardstown",
+   "time": "15:10",
+   "url": "https://www.oddschecker.com/horse-racing/leopardstown/15:10/winner",
+   "sl_overround_pct": 45.6,
+   "runners": 19,
+   "books": 25,
+   "best_overround_pct": 107.9,
+   "best_fixed_overround_pct": 136.2,
+   "median_book_overround_pct": 149.8,
+   "median_book": "QN",
+   "title": "Leopardstown 15:10 Betting Odds- Winner | Horse Racing | Oddschecker"
+  }
+ ]
+}

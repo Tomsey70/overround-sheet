@@ -66,7 +66,9 @@ jobs:
           OVERROUND_KEY: ${{ secrets.OVERROUND_KEY }}
         run: |
           python3 -c "import json,os,datetime;day=datetime.datetime.utcnow().strftime('%Y-%m-%d');print(json.dumps({'k':os.environ['OVERROUND_KEY'],'a':'overpublish','day':day,'csv':open('overround-'+day+'.csv').read()}))" > payload.json
-          curl -sS -m 60 -X POST "https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec" -H "Content-Type: application/json" --data-binary @payload.json -L
+          URL="https://script.google.com/macros/s/AKfycby1I6eZUoHCXvy79e3xTUCYLJnuG7Zf8iX1HGPFcs2G1uibrckki0JHTJreyU0xLX-h/exec"
+          curl -sS -m 60 -o /dev/null -X POST "$URL" -H "Content-Type: application/json" --data-binary @payload.json
+          curl -sSL -m 60 "$URL?a=overday&k=$OVERROUND_KEY"
           rm -f payload.json
 
       - name: tell search engines (IndexNow)

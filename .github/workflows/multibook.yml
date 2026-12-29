@@ -5,7 +5,11 @@ name: multibook
 
 on:
   schedule:
+    # GitHub Actions cron on this repo fires late or not at all.
+    # Several slots raise the chance at least one lands.
+    - cron: "30 5 * * *"
     - cron: "0 7 * * *"   # 07:00 UTC, a few hours before the first race
+    - cron: "30 8 * * *"
   workflow_dispatch:
     inputs:
       limit:

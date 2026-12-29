@@ -5,7 +5,10 @@ name: overround-daily
 
 on:
   schedule:
+    # GitHub Actions cron on this repo fires late or not at all; several slots raise the odds one lands.
+    - cron: "0 6 * * *"
     - cron: "0 8 * * *"   # 08:00 UTC, ~5h before the first race
+    - cron: "30 9 * * *"
   workflow_dispatch:
 
 permissions:

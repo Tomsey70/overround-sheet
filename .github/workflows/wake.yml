@@ -1,0 +1,29 @@
+name: wake
+
+# GitHub's schedule fires late (4-10h) on this repo, so wake.py sleeps until
+# 06:45 UTC, re-dispatching itself to stay under the 6h job cap, then starts
+# the two build workflows. The crons on daily.yml / multibook.yml stay as backup.
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: wake
+  cancel-in-progress: false
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the build window, then start the builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 _src/wake.py

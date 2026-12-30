@@ -1,347 +1,203 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "races": [
   {
-   "meeting": "Leopardstown",
-   "time": "13:37",
-   "runners": 25,
+   "meeting": "Haydock",
+   "time": "14:53",
+   "runners": 15,
    "books": 25,
-   "best_overround_pct": 67.4,
-   "median_book_overround_pct": 161.0,
-   "sl_overround_pct": 143.3
+   "best_overround_pct": 104.4,
+   "median_book_overround_pct": 145.6,
+   "sl_overround_pct": 130.5
   },
   {
-   "meeting": "Limerick",
-   "time": "13:25",
-   "runners": 19,
+   "meeting": "Newcastle",
+   "time": "19:25",
+   "runners": 14,
    "books": 25,
-   "best_overround_pct": 54.6,
-   "median_book_overround_pct": 159.4,
-   "sl_overround_pct": 142.0
+   "best_overround_pct": 106.4,
+   "median_book_overround_pct": 153.6,
+   "sl_overround_pct": 128.6
   },
   {
-   "meeting": "Limerick",
-   "time": "12:15",
-   "runners": 19,
-   "books": 25,
-   "best_overround_pct": 70.9,
-   "median_book_overround_pct": 182.3,
-   "sl_overround_pct": 136.9
-  },
-  {
-   "meeting": "Limerick",
-   "time": "12:50",
-   "runners": 20,
-   "books": 25,
-   "best_overround_pct": 103.6,
-   "median_book_overround_pct": 216.6,
-   "sl_overround_pct": 136.9
-  },
-  {
-   "meeting": "Leopardstown",
-   "time": "12:00",
-   "runners": 20,
-   "books": 25,
-   "best_overround_pct": 89.6,
-   "median_book_overround_pct": 153.2,
-   "sl_overround_pct": 136.0
-  },
-  {
-   "meeting": "Leopardstown",
-   "time": "15:14",
-   "runners": 17,
-   "books": 25,
-   "best_overround_pct": 44.7,
-   "median_book_overround_pct": 151.2,
-   "sl_overround_pct": 135.2
-  },
-  {
-   "meeting": "Limerick",
-   "time": "15:33",
-   "runners": 17,
-   "books": 24,
-   "best_overround_pct": 105.8,
-   "median_book_overround_pct": 148.3,
-   "sl_overround_pct": 132.5
-  },
-  {
-   "meeting": "Limerick",
-   "time": "11:40",
+   "meeting": "Newcastle",
+   "time": "18:55",
    "runners": 13,
    "books": 25,
-   "best_overround_pct": 52.1,
-   "median_book_overround_pct": 132.3,
-   "sl_overround_pct": 126.8
+   "best_overround_pct": 107.1,
+   "median_book_overround_pct": 137.8,
+   "sl_overround_pct": 126.0
   },
   {
-   "meeting": "Limerick",
-   "time": "15:03",
+   "meeting": "Taunton",
+   "time": "12:30",
+   "runners": 13,
+   "books": 25,
+   "best_overround_pct": 49.5,
+   "median_book_overround_pct": 137.2,
+   "sl_overround_pct": 125.8
+  },
+  {
+   "meeting": "Taunton",
+   "time": "14:35",
    "runners": 15,
    "books": 25,
-   "best_overround_pct": 196.4,
-   "median_book_overround_pct": 168.4,
-   "sl_overround_pct": 124.9
+   "best_overround_pct": 109.4,
+   "median_book_overround_pct": 162.7,
+   "sl_overround_pct": 125.7
   },
   {
-   "meeting": "Newbury",
-   "time": "13:15",
+   "meeting": "Newcastle",
+   "time": "16:55",
    "runners": 12,
    "books": 25,
-   "best_overround_pct": 40.8,
-   "median_book_overround_pct": 174.6,
-   "sl_overround_pct": 123.8
+   "best_overround_pct": 103.9,
+   "median_book_overround_pct": 136.8,
+   "sl_overround_pct": 124.8
   },
   {
-   "meeting": "Leopardstown",
-   "time": "13:05",
+   "meeting": "Taunton",
+   "time": "13:00",
+   "runners": 14,
+   "books": 25,
+   "best_overround_pct": 70.8,
+   "median_book_overround_pct": 134.9,
+   "sl_overround_pct": 124.2
+  },
+  {
+   "meeting": "Haydock",
+   "time": "13:45",
+   "runners": 11,
+   "books": 25,
+   "best_overround_pct": 103.1,
+   "median_book_overround_pct": 132.9,
+   "sl_overround_pct": 122.6
+  },
+  {
+   "meeting": "Haydock",
+   "time": "12:45",
    "runners": 12,
    "books": 25,
-   "best_overround_pct": 74.9,
-   "median_book_overround_pct": 136.5,
-   "sl_overround_pct": 123.5
+   "best_overround_pct": 68.1,
+   "median_book_overround_pct": 128.3,
+   "sl_overround_pct": 122.5
   },
   {
-   "meeting": "Wolverhampton",
-   "time": "19:00",
-   "runners": 11,
-   "books": 25,
-   "best_overround_pct": 108.2,
-   "median_book_overround_pct": 139.6,
-   "sl_overround_pct": 122.8
-  },
-  {
-   "meeting": "Leopardstown",
-   "time": "12:30",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 28.1,
-   "median_book_overround_pct": 136.3,
-   "sl_overround_pct": 122.7
-  },
-  {
-   "meeting": "Leopardstown",
-   "time": "15:44",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 100.8,
-   "median_book_overround_pct": 120.2,
-   "sl_overround_pct": 122.0
-  },
-  {
-   "meeting": "Newbury",
-   "time": "12:43",
-   "runners": 11,
-   "books": 25,
-   "best_overround_pct": 54.2,
-   "median_book_overround_pct": 136.9,
-   "sl_overround_pct": 120.6
-  },
-  {
-   "meeting": "Doncaster",
-   "time": "13:30",
-   "runners": 11,
-   "books": 25,
-   "best_overround_pct": 117.2,
-   "median_book_overround_pct": 141.7,
-   "sl_overround_pct": 119.2
-  },
-  {
-   "meeting": "Leopardstown",
-   "time": "14:10",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 73.0,
-   "median_book_overround_pct": 136.2,
-   "sl_overround_pct": 118.9
-  },
-  {
-   "meeting": "Doncaster",
-   "time": "12:20",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 37.0,
-   "median_book_overround_pct": 128.4,
-   "sl_overround_pct": 118.7
-  },
-  {
-   "meeting": "Doncaster",
-   "time": "11:45",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 46.0,
-   "median_book_overround_pct": 137.8,
-   "sl_overround_pct": 117.8
-  },
-  {
-   "meeting": "Limerick",
-   "time": "14:30",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 82.1,
-   "median_book_overround_pct": 130.9,
-   "sl_overround_pct": 117.6
-  },
-  {
-   "meeting": "Newbury",
-   "time": "14:57",
+   "meeting": "Newcastle",
+   "time": "17:25",
    "runners": 10,
    "books": 25,
-   "best_overround_pct": 54.4,
-   "median_book_overround_pct": 142.7,
-   "sl_overround_pct": 116.3
+   "best_overround_pct": 103.8,
+   "median_book_overround_pct": 124.3,
+   "sl_overround_pct": 121.3
   },
   {
-   "meeting": "Newbury",
-   "time": "15:30",
-   "runners": 15,
+   "meeting": "Newcastle",
+   "time": "17:55",
+   "runners": 10,
    "books": 25,
-   "best_overround_pct": 102.0,
-   "median_book_overround_pct": 146.4,
-   "sl_overround_pct": 116.2
+   "best_overround_pct": 106.1,
+   "median_book_overround_pct": 138.6,
+   "sl_overround_pct": 121.2
   },
   {
-   "meeting": "Leopardstown",
-   "time": "14:40",
-   "runners": 7,
+   "meeting": "Taunton",
+   "time": "15:10",
+   "runners": 10,
    "books": 25,
-   "best_overround_pct": 97.0,
-   "median_book_overround_pct": 117.8,
-   "sl_overround_pct": 115.6
+   "best_overround_pct": 106.7,
+   "median_book_overround_pct": 128.8,
+   "sl_overround_pct": 120.7
   },
   {
-   "meeting": "Doncaster",
-   "time": "14:35",
-   "runners": 7,
+   "meeting": "Newcastle",
+   "time": "15:55",
+   "runners": 9,
    "books": 25,
-   "best_overround_pct": 46.5,
-   "median_book_overround_pct": 127.3,
+   "best_overround_pct": 104.3,
+   "median_book_overround_pct": 122.4,
+   "sl_overround_pct": 119.3
+  },
+  {
+   "meeting": "Haydock",
+   "time": "12:15",
+   "runners": 9,
+   "books": 25,
+   "best_overround_pct": 50.6,
+   "median_book_overround_pct": 128.3,
    "sl_overround_pct": 115.3
   },
   {
-   "meeting": "Limerick",
+   "meeting": "Newcastle",
+   "time": "15:20",
+   "runners": 7,
+   "books": 25,
+   "best_overround_pct": 103.3,
+   "median_book_overround_pct": 120.2,
+   "sl_overround_pct": 114.4
+  },
+  {
+   "meeting": "Taunton",
+   "time": "15:45",
+   "runners": 7,
+   "books": 25,
+   "best_overround_pct": 107.3,
+   "median_book_overround_pct": 121.1,
+   "sl_overround_pct": 114.3
+  },
+  {
+   "meeting": "Newcastle",
+   "time": "18:25",
+   "runners": 7,
+   "books": 25,
+   "best_overround_pct": 103.2,
+   "median_book_overround_pct": 122.4,
+   "sl_overround_pct": 114.3
+  },
+  {
+   "meeting": "Taunton",
+   "time": "13:30",
+   "runners": 6,
+   "books": 25,
+   "best_overround_pct": 105.2,
+   "median_book_overround_pct": 125.9,
+   "sl_overround_pct": 113.5
+  },
+  {
+   "meeting": "Taunton",
    "time": "14:00",
-   "runners": 8,
-   "books": 25,
-   "best_overround_pct": 52.4,
-   "median_book_overround_pct": 124.4,
-   "sl_overround_pct": 115.1
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "17:00",
    "runners": 7,
    "books": 25,
-   "best_overround_pct": 103.7,
-   "median_book_overround_pct": 120.7,
-   "sl_overround_pct": 114.5
+   "best_overround_pct": 108.5,
+   "median_book_overround_pct": 134.7,
+   "sl_overround_pct": 112.5
   },
   {
-   "meeting": "Wolverhampton",
-   "time": "19:30",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 103.0,
-   "median_book_overround_pct": 137.3,
-   "sl_overround_pct": 114.0
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "17:30",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 103.4,
-   "median_book_overround_pct": 120.8,
-   "sl_overround_pct": 112.3
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "20:00",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 104.3,
-   "median_book_overround_pct": 118.0,
-   "sl_overround_pct": 112.3
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "18:30",
+   "meeting": "Newcastle",
+   "time": "16:25",
    "runners": 5,
    "books": 25,
-   "best_overround_pct": 105.6,
-   "median_book_overround_pct": 113.9,
-   "sl_overround_pct": 110.9
+   "best_overround_pct": 102.6,
+   "median_book_overround_pct": 115.2,
+   "sl_overround_pct": 110.3
   },
   {
-   "meeting": "Newbury",
-   "time": "12:10",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 64.1,
-   "median_book_overround_pct": 120.5,
-   "sl_overround_pct": 110.4
-  },
-  {
-   "meeting": "Doncaster",
-   "time": "14:05",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 84.4,
-   "median_book_overround_pct": 152.7,
-   "sl_overround_pct": 110.2
-  },
-  {
-   "meeting": "Newbury",
-   "time": "14:22",
+   "meeting": "Haydock",
+   "time": "14:18",
    "runners": 9,
    "books": 25,
-   "best_overround_pct": 116.0,
-   "median_book_overround_pct": 190.1,
-   "sl_overround_pct": 109.8
+   "best_overround_pct": 111.8,
+   "median_book_overround_pct": 155.1,
+   "sl_overround_pct": 107.6
   },
   {
-   "meeting": "Doncaster",
-   "time": "12:55",
+   "meeting": "Haydock",
+   "time": "13:15",
    "runners": 7,
    "books": 25,
-   "best_overround_pct": 50.3,
-   "median_book_overround_pct": 143.1,
-   "sl_overround_pct": 109.5
-  },
-  {
-   "meeting": "Newbury",
-   "time": "13:50",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 96.2,
-   "median_book_overround_pct": 150.9,
-   "sl_overround_pct": 109.3
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "18:00",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 104.5,
-   "median_book_overround_pct": 131.1,
-   "sl_overround_pct": 109.2
-  },
-  {
-   "meeting": "Doncaster",
-   "time": "15:10",
-   "runners": 6,
-   "books": 25,
-   "best_overround_pct": 72.1,
-   "median_book_overround_pct": 140.1,
-   "sl_overround_pct": 109.0
-  },
-  {
-   "meeting": "Wolverhampton",
-   "time": "20:30",
-   "runners": 8,
-   "books": 25,
-   "best_overround_pct": 121.4,
-   "median_book_overround_pct": 151.2,
-   "sl_overround_pct": 102.9
+   "best_overround_pct": 121.5,
+   "median_book_overround_pct": 138.5,
+   "sl_overround_pct": 103.0
   }
  ]
 }

@@ -6,9 +6,9 @@
    "time": "15:16",
    "runners": 23,
    "books": 25,
-   "best_overround_pct": 117.4,
-   "median_book_overround_pct": 177.9,
-   "sl_overround_pct": 136.5
+   "best_overround_pct": 51.6,
+   "median_book_overround_pct": 172.1,
+   "sl_overround_pct": 143.0
   },
   {
    "meeting": "Punchestown",
@@ -51,18 +51,9 @@
    "time": "15:35",
    "runners": 15,
    "books": 25,
-   "best_overround_pct": 102.7,
-   "median_book_overround_pct": 133.6,
-   "sl_overround_pct": 130.5
-  },
-  {
-   "meeting": "Punchestown",
-   "time": "15:46",
-   "runners": 13,
-   "books": 25,
-   "best_overround_pct": 106.0,
-   "median_book_overround_pct": 137.3,
-   "sl_overround_pct": 130.4
+   "best_overround_pct": 51.8,
+   "median_book_overround_pct": 137.0,
+   "sl_overround_pct": 129.5
   },
   {
    "meeting": "Warwick",
@@ -101,6 +92,33 @@
    "sl_overround_pct": 126.8
   },
   {
+   "meeting": "Warwick",
+   "time": "15:00",
+   "runners": 14,
+   "books": 25,
+   "best_overround_pct": 67.9,
+   "median_book_overround_pct": 155.7,
+   "sl_overround_pct": 126.3
+  },
+  {
+   "meeting": "Punchestown",
+   "time": "15:46",
+   "runners": 13,
+   "books": 25,
+   "best_overround_pct": 50.9,
+   "median_book_overround_pct": 133.7,
+   "sl_overround_pct": 126.1
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "15:40",
+   "runners": 13,
+   "books": 25,
+   "best_overround_pct": 70.0,
+   "median_book_overround_pct": 159.4,
+   "sl_overround_pct": 125.6
+  },
+  {
    "meeting": "Lingfield",
    "time": "11:10",
    "runners": 12,
@@ -117,6 +135,15 @@
    "best_overround_pct": 69.8,
    "median_book_overround_pct": 136.7,
    "sl_overround_pct": 124.2
+  },
+  {
+   "meeting": "Uttoxeter",
+   "time": "15:25",
+   "runners": 14,
+   "books": 25,
+   "best_overround_pct": 166.6,
+   "median_book_overround_pct": 138.8,
+   "sl_overround_pct": 123.1
   },
   {
    "meeting": "Lingfield",
@@ -191,15 +218,6 @@
    "sl_overround_pct": 117.6
   },
   {
-   "meeting": "Lingfield",
-   "time": "15:10",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 104.4,
-   "median_book_overround_pct": 131.7,
-   "sl_overround_pct": 115.3
-  },
-  {
    "meeting": "Warwick",
    "time": "12:05",
    "runners": 10,
@@ -227,6 +245,15 @@
    "sl_overround_pct": 113.5
   },
   {
+   "meeting": "Lingfield",
+   "time": "15:10",
+   "runners": 7,
+   "books": 25,
+   "best_overround_pct": 80.4,
+   "median_book_overround_pct": 129.6,
+   "sl_overround_pct": 113.5
+  },
+  {
    "meeting": "Uttoxeter",
    "time": "12:30",
    "runners": 7,
@@ -243,33 +270,6 @@
    "best_overround_pct": 81.0,
    "median_book_overround_pct": 119.4,
    "sl_overround_pct": 110.9
-  },
-  {
-   "meeting": "Lingfield",
-   "time": "15:40",
-   "runners": 13,
-   "books": 25,
-   "best_overround_pct": 125.9,
-   "median_book_overround_pct": 162.2,
-   "sl_overround_pct": 109.6
-  },
-  {
-   "meeting": "Uttoxeter",
-   "time": "15:25",
-   "runners": 14,
-   "books": 25,
-   "best_overround_pct": 202.3,
-   "median_book_overround_pct": 142.3,
-   "sl_overround_pct": 107.2
-  },
-  {
-   "meeting": "Warwick",
-   "time": "15:00",
-   "runners": 14,
-   "books": 25,
-   "best_overround_pct": 102.7,
-   "median_book_overround_pct": 153.1,
-   "sl_overround_pct": 105.4
   }
  ]
 }

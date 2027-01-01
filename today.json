@@ -24,9 +24,9 @@
    "time": "15:30",
    "runners": 17,
    "books": 25,
-   "best_overround_pct": 106.2,
-   "median_book_overround_pct": 145.2,
-   "sl_overround_pct": 133.8
+   "best_overround_pct": 86.2,
+   "median_book_overround_pct": 145.4,
+   "sl_overround_pct": 131.2
   },
   {
    "meeting": "Tramore",
@@ -48,6 +48,33 @@
   },
   {
    "meeting": "Southwell",
+   "time": "15:39",
+   "runners": 12,
+   "books": 25,
+   "best_overround_pct": 54.1,
+   "median_book_overround_pct": 163.4,
+   "sl_overround_pct": 127.0
+  },
+  {
+   "meeting": "Newcastle",
+   "time": "16:30",
+   "runners": 12,
+   "books": 25,
+   "best_overround_pct": 53.2,
+   "median_book_overround_pct": 140.0,
+   "sl_overround_pct": 126.5
+  },
+  {
+   "meeting": "Southwell",
+   "time": "16:10",
+   "runners": 12,
+   "books": 25,
+   "best_overround_pct": 71.2,
+   "median_book_overround_pct": 140.4,
+   "sl_overround_pct": 126.5
+  },
+  {
+   "meeting": "Southwell",
    "time": "13:15",
    "runners": 9,
    "books": 25,
@@ -63,15 +90,6 @@
    "best_overround_pct": 39.9,
    "median_book_overround_pct": 147.7,
    "sl_overround_pct": 125.9
-  },
-  {
-   "meeting": "Southwell",
-   "time": "16:10",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 103.5,
-   "median_book_overround_pct": 142.2,
-   "sl_overround_pct": 125.3
   },
   {
    "meeting": "Newcastle",
@@ -92,15 +110,6 @@
    "sl_overround_pct": 125.1
   },
   {
-   "meeting": "Newcastle",
-   "time": "16:30",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 103.8,
-   "median_book_overround_pct": 145.1,
-   "sl_overround_pct": 124.8
-  },
-  {
    "meeting": "Windsor",
    "time": "14:13",
    "runners": 11,
@@ -119,15 +128,6 @@
    "sl_overround_pct": 121.8
   },
   {
-   "meeting": "Southwell",
-   "time": "16:45",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 105.5,
-   "median_book_overround_pct": 123.8,
-   "sl_overround_pct": 121.0
-  },
-  {
    "meeting": "Tramore",
    "time": "14:20",
    "runners": 8,
@@ -135,15 +135,6 @@
    "best_overround_pct": 84.9,
    "median_book_overround_pct": 132.8,
    "sl_overround_pct": 120.7
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "15:29",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 48.5,
-   "median_book_overround_pct": 130.4,
-   "sl_overround_pct": 120.5
   },
   {
    "meeting": "Windsor",
@@ -164,6 +155,33 @@
    "sl_overround_pct": 119.8
   },
   {
+   "meeting": "Southwell",
+   "time": "16:45",
+   "runners": 10,
+   "books": 25,
+   "best_overround_pct": 50.7,
+   "median_book_overround_pct": 135.6,
+   "sl_overround_pct": 119.4
+  },
+  {
+   "meeting": "Newcastle",
+   "time": "16:00",
+   "runners": 9,
+   "books": 25,
+   "best_overround_pct": 61.4,
+   "median_book_overround_pct": 134.0,
+   "sl_overround_pct": 118.9
+  },
+  {
+   "meeting": "Newcastle",
+   "time": "15:29",
+   "runners": 10,
+   "books": 25,
+   "best_overround_pct": 48.5,
+   "median_book_overround_pct": 130.4,
+   "sl_overround_pct": 118.9
+  },
+  {
    "meeting": "Newcastle",
    "time": "14:53",
    "runners": 10,
@@ -171,15 +189,6 @@
    "best_overround_pct": 80.6,
    "median_book_overround_pct": 165.2,
    "sl_overround_pct": 118.7
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "16:00",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 105.3,
-   "median_book_overround_pct": 130.7,
-   "sl_overround_pct": 118.2
   },
   {
    "meeting": "Exeter",
@@ -213,9 +222,18 @@
    "time": "17:00",
    "runners": 8,
    "books": 25,
-   "best_overround_pct": 103.1,
-   "median_book_overround_pct": 130.2,
+   "best_overround_pct": 100.9,
+   "median_book_overround_pct": 118.2,
    "sl_overround_pct": 116.5
+  },
+  {
+   "meeting": "Windsor",
+   "time": "15:23",
+   "runners": 8,
+   "books": 25,
+   "best_overround_pct": 95.4,
+   "median_book_overround_pct": 199.0,
+   "sl_overround_pct": 115.7
   },
   {
    "meeting": "Exeter",
@@ -231,8 +249,8 @@
    "time": "17:30",
    "runners": 7,
    "books": 25,
-   "best_overround_pct": 108.9,
-   "median_book_overround_pct": 134.4,
+   "best_overround_pct": 102.8,
+   "median_book_overround_pct": 136.2,
    "sl_overround_pct": 114.7
   },
   {
@@ -306,15 +324,6 @@
    "best_overround_pct": 76.7,
    "median_book_overround_pct": 187.2,
    "sl_overround_pct": 109.8
-  },
-  {
-   "meeting": "Southwell",
-   "time": "15:39",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 117.0,
-   "median_book_overround_pct": 150.0,
-   "sl_overround_pct": 109.2
   }
  ]
 }

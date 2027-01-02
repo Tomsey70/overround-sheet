@@ -1,329 +1,266 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "races": [
   {
-   "meeting": "Tramore",
-   "time": "13:45",
-   "runners": 19,
+   "meeting": "Cork",
+   "time": "12:00",
+   "runners": 27,
    "books": 25,
-   "best_overround_pct": 99.1,
-   "median_book_overround_pct": 201.7,
-   "sl_overround_pct": 136.0
+   "best_overround_pct": 193.6,
+   "median_book_overround_pct": 155.9,
+   "sl_overround_pct": 142.4
   },
   {
-   "meeting": "Exeter",
-   "time": "14:05",
-   "runners": 16,
+   "meeting": "Cork",
+   "time": "15:17",
+   "runners": 14,
    "books": 25,
-   "best_overround_pct": 48.3,
-   "median_book_overround_pct": 147.2,
-   "sl_overround_pct": 134.5
+   "best_overround_pct": 104.8,
+   "median_book_overround_pct": 136.7,
+   "sl_overround_pct": 128.6
   },
   {
-   "meeting": "Tramore",
-   "time": "15:30",
-   "runners": 17,
-   "books": 25,
-   "best_overround_pct": 86.2,
-   "median_book_overround_pct": 145.4,
-   "sl_overround_pct": 131.2
+   "meeting": "Sandown",
+   "time": "12:10",
+   "runners": 12,
+   "books": 2,
+   "best_overround_pct": 1090.9,
+   "median_book_overround_pct": 1090.9,
+   "sl_overround_pct": 124.6
   },
   {
-   "meeting": "Tramore",
-   "time": "12:02",
-   "runners": 18,
+   "meeting": "Wolverhampton",
+   "time": "15:35",
+   "runners": 12,
    "books": 25,
-   "best_overround_pct": 82.4,
-   "median_book_overround_pct": 142.3,
-   "sl_overround_pct": 128.1
-  },
-  {
-   "meeting": "Exeter",
-   "time": "15:15",
-   "runners": 15,
-   "books": 25,
-   "best_overround_pct": 84.0,
-   "median_book_overround_pct": 143.4,
-   "sl_overround_pct": 127.1
+   "best_overround_pct": 101.9,
+   "median_book_overround_pct": 178.8,
+   "sl_overround_pct": 124.2
   },
   {
    "meeting": "Southwell",
-   "time": "15:39",
+   "time": "20:00",
    "runners": 12,
-   "books": 25,
-   "best_overround_pct": 54.1,
-   "median_book_overround_pct": 163.4,
-   "sl_overround_pct": 127.0
+   "books": 24,
+   "best_overround_pct": 104.1,
+   "median_book_overround_pct": 135.2,
+   "sl_overround_pct": 124.1
   },
   {
-   "meeting": "Newcastle",
-   "time": "16:30",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 53.2,
-   "median_book_overround_pct": 140.0,
-   "sl_overround_pct": 126.5
-  },
-  {
-   "meeting": "Southwell",
-   "time": "16:10",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 71.2,
-   "median_book_overround_pct": 140.4,
-   "sl_overround_pct": 126.5
-  },
-  {
-   "meeting": "Southwell",
-   "time": "13:15",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 43.7,
-   "median_book_overround_pct": 140.8,
-   "sl_overround_pct": 126.0
-  },
-  {
-   "meeting": "Exeter",
-   "time": "12:20",
-   "runners": 13,
-   "books": 25,
-   "best_overround_pct": 39.9,
-   "median_book_overround_pct": 147.7,
-   "sl_overround_pct": 125.9
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "14:19",
-   "runners": 12,
-   "books": 25,
-   "best_overround_pct": 75.8,
-   "median_book_overround_pct": 130.1,
-   "sl_overround_pct": 125.1
-  },
-  {
-   "meeting": "Exeter",
-   "time": "12:55",
-   "runners": 16,
-   "books": 25,
-   "best_overround_pct": 20.5,
-   "median_book_overround_pct": 133.7,
-   "sl_overround_pct": 125.1
-  },
-  {
-   "meeting": "Windsor",
-   "time": "14:13",
+   "meeting": "Wolverhampton",
+   "time": "15:05",
    "runners": 11,
    "books": 25,
-   "best_overround_pct": 38.2,
-   "median_book_overround_pct": 135.7,
-   "sl_overround_pct": 122.1
+   "best_overround_pct": 105.0,
+   "median_book_overround_pct": 134.4,
+   "sl_overround_pct": 123.6
   },
   {
-   "meeting": "Windsor",
-   "time": "13:05",
-   "runners": 13,
+   "meeting": "Lingfield",
+   "time": "11:35",
+   "runners": 11,
    "books": 25,
-   "best_overround_pct": 45.7,
-   "median_book_overround_pct": 151.1,
-   "sl_overround_pct": 121.8
+   "best_overround_pct": 72.5,
+   "median_book_overround_pct": 128.6,
+   "sl_overround_pct": 122.3
   },
   {
-   "meeting": "Tramore",
-   "time": "14:20",
-   "runners": 8,
+   "meeting": "Lingfield",
+   "time": "12:35",
+   "runners": 11,
    "books": 25,
-   "best_overround_pct": 84.9,
-   "median_book_overround_pct": 132.8,
+   "best_overround_pct": 187.6,
+   "median_book_overround_pct": 137.0,
+   "sl_overround_pct": 121.1
+  },
+  {
+   "meeting": "Wolverhampton",
+   "time": "17:15",
+   "runners": 10,
+   "books": 25,
+   "best_overround_pct": 104.3,
+   "median_book_overround_pct": 138.7,
    "sl_overround_pct": 120.7
   },
   {
-   "meeting": "Windsor",
-   "time": "13:38",
-   "runners": 12,
+   "meeting": "Wolverhampton",
+   "time": "16:10",
+   "runners": 11,
    "books": 25,
-   "best_overround_pct": 93.9,
-   "median_book_overround_pct": 167.8,
-   "sl_overround_pct": 120.3
+   "best_overround_pct": 198.3,
+   "median_book_overround_pct": 126.6,
+   "sl_overround_pct": 120.6
   },
   {
-   "meeting": "Tramore",
-   "time": "13:10",
+   "meeting": "Lingfield",
+   "time": "12:05",
+   "runners": 11,
+   "books": 25,
+   "best_overround_pct": 66.4,
+   "median_book_overround_pct": 141.3,
+   "sl_overround_pct": 120.4
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "15:22",
    "runners": 10,
    "books": 25,
-   "best_overround_pct": 89.3,
-   "median_book_overround_pct": 128.0,
-   "sl_overround_pct": 119.8
+   "best_overround_pct": 107.2,
+   "median_book_overround_pct": 125.0,
+   "sl_overround_pct": 120.1
+  },
+  {
+   "meeting": "Cork",
+   "time": "14:10",
+   "runners": 10,
+   "books": 25,
+   "best_overround_pct": 104.4,
+   "median_book_overround_pct": 130.8,
+   "sl_overround_pct": 119.2
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "14:15",
+   "runners": 9,
+   "books": 25,
+   "best_overround_pct": 103.7,
+   "median_book_overround_pct": 122.1,
+   "sl_overround_pct": 118.8
   },
   {
    "meeting": "Southwell",
-   "time": "16:45",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 50.7,
-   "median_book_overround_pct": 135.6,
-   "sl_overround_pct": 119.4
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "16:00",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 61.4,
-   "median_book_overround_pct": 134.0,
-   "sl_overround_pct": 118.9
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "15:29",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 48.5,
-   "median_book_overround_pct": 130.4,
-   "sl_overround_pct": 118.9
-  },
-  {
-   "meeting": "Newcastle",
-   "time": "14:53",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 80.6,
-   "median_book_overround_pct": 165.2,
-   "sl_overround_pct": 118.7
-  },
-  {
-   "meeting": "Exeter",
-   "time": "14:40",
-   "runners": 10,
-   "books": 25,
-   "best_overround_pct": 40.9,
-   "median_book_overround_pct": 135.3,
-   "sl_overround_pct": 117.8
-  },
-  {
-   "meeting": "Tramore",
-   "time": "14:55",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 59.3,
-   "median_book_overround_pct": 133.6,
-   "sl_overround_pct": 117.3
-  },
-  {
-   "meeting": "Windsor",
-   "time": "14:48",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 39.8,
-   "median_book_overround_pct": 129.1,
+   "time": "18:30",
+   "runners": 8,
+   "books": 24,
+   "best_overround_pct": 104.2,
+   "median_book_overround_pct": 169.6,
    "sl_overround_pct": 117.0
   },
   {
-   "meeting": "Newcastle",
-   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "time": "13:55",
    "runners": 8,
    "books": 25,
-   "best_overround_pct": 100.9,
-   "median_book_overround_pct": 118.2,
-   "sl_overround_pct": 116.5
+   "best_overround_pct": 106.4,
+   "median_book_overround_pct": 136.0,
+   "sl_overround_pct": 116.9
   },
   {
-   "meeting": "Windsor",
-   "time": "15:23",
+   "meeting": "Southwell",
+   "time": "18:00",
+   "runners": 8,
+   "books": 24,
+   "best_overround_pct": 105.0,
+   "median_book_overround_pct": 125.7,
+   "sl_overround_pct": 116.8
+  },
+  {
+   "meeting": "Southwell",
+   "time": "19:00",
+   "runners": 8,
+   "books": 24,
+   "best_overround_pct": 105.7,
+   "median_book_overround_pct": 120.4,
+   "sl_overround_pct": 116.8
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "14:45",
    "runners": 8,
    "books": 25,
-   "best_overround_pct": 95.4,
-   "median_book_overround_pct": 199.0,
-   "sl_overround_pct": 115.7
+   "best_overround_pct": 102.1,
+   "median_book_overround_pct": 126.7,
+   "sl_overround_pct": 116.6
   },
   {
-   "meeting": "Exeter",
-   "time": "11:45",
+   "meeting": "Cork",
+   "time": "13:00",
    "runners": 8,
    "books": 25,
-   "best_overround_pct": 61.3,
-   "median_book_overround_pct": 125.5,
-   "sl_overround_pct": 115.6
+   "best_overround_pct": 103.3,
+   "median_book_overround_pct": 126.6,
+   "sl_overround_pct": 116.4
   },
   {
-   "meeting": "Newcastle",
+   "meeting": "Southwell",
    "time": "17:30",
    "runners": 7,
-   "books": 25,
-   "best_overround_pct": 102.8,
-   "median_book_overround_pct": 136.2,
-   "sl_overround_pct": 114.7
+   "books": 24,
+   "best_overround_pct": 105.9,
+   "median_book_overround_pct": 120.5,
+   "sl_overround_pct": 116.0
   },
   {
-   "meeting": "Newcastle",
-   "time": "13:44",
-   "runners": 7,
+   "meeting": "Cork",
+   "time": "14:40",
+   "runners": 16,
    "books": 25,
-   "best_overround_pct": 60.0,
-   "median_book_overround_pct": 129.8,
-   "sl_overround_pct": 114.5
-  },
-  {
-   "meeting": "Southwell",
-   "time": "13:50",
-   "runners": 9,
-   "books": 25,
-   "best_overround_pct": 107.2,
-   "median_book_overround_pct": 163.0,
-   "sl_overround_pct": 113.6
-  },
-  {
-   "meeting": "Tramore",
-   "time": "12:37",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 94.5,
-   "median_book_overround_pct": 147.2,
-   "sl_overround_pct": 113.1
+   "best_overround_pct": 113.4,
+   "median_book_overround_pct": 159.9,
+   "sl_overround_pct": 115.8
   },
   {
    "meeting": "Southwell",
-   "time": "14:25",
+   "time": "20:30",
+   "runners": 7,
+   "books": 24,
+   "best_overround_pct": 105.2,
+   "median_book_overround_pct": 118.4,
+   "sl_overround_pct": 115.3
+  },
+  {
+   "meeting": "Southwell",
+   "time": "19:30",
    "runners": 6,
-   "books": 25,
-   "best_overround_pct": 82.3,
-   "median_book_overround_pct": 114.2,
-   "sl_overround_pct": 112.5
-  },
-  {
-   "meeting": "Windsor",
-   "time": "12:30",
-   "runners": 8,
-   "books": 25,
-   "best_overround_pct": 48.2,
-   "median_book_overround_pct": 129.2,
-   "sl_overround_pct": 111.4
-  },
-  {
-   "meeting": "Exeter",
-   "time": "13:30",
-   "runners": 7,
-   "books": 25,
-   "best_overround_pct": 67.5,
-   "median_book_overround_pct": 141.3,
-   "sl_overround_pct": 110.6
+   "books": 24,
+   "best_overround_pct": 102.7,
+   "median_book_overround_pct": 116.4,
+   "sl_overround_pct": 113.7
   },
   {
    "meeting": "Southwell",
-   "time": "15:00",
+   "time": "17:00",
+   "runners": 6,
+   "books": 24,
+   "best_overround_pct": 103.9,
+   "median_book_overround_pct": 133.9,
+   "sl_overround_pct": 112.1
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "13:05",
    "runners": 5,
    "books": 25,
-   "best_overround_pct": 32.7,
-   "median_book_overround_pct": 113.3,
+   "best_overround_pct": 101.9,
+   "median_book_overround_pct": 114.2,
    "sl_overround_pct": 110.3
   },
   {
-   "meeting": "Windsor",
-   "time": "11:55",
-   "runners": 5,
+   "meeting": "Cork",
+   "time": "12:30",
+   "runners": 6,
    "books": 25,
-   "best_overround_pct": 76.7,
-   "median_book_overround_pct": 187.2,
+   "best_overround_pct": 92.5,
+   "median_book_overround_pct": 166.7,
    "sl_overround_pct": 109.8
+  },
+  {
+   "meeting": "Lingfield",
+   "time": "13:40",
+   "runners": 12,
+   "books": 25,
+   "best_overround_pct": 110.0,
+   "median_book_overround_pct": 136.9,
+   "sl_overround_pct": 108.2
+  },
+  {
+   "meeting": "Cork",
+   "time": "13:35",
+   "runners": 9,
+   "books": 25,
+   "best_overround_pct": 113.9,
+   "median_book_overround_pct": 143.7,
+   "sl_overround_pct": 107.1
   }
  ]
 }
